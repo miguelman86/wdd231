@@ -1,4 +1,4 @@
-@media only screen and (min-width: 660px) {
+@media only screen and (min-width: 641px) {
 
     header,
     main,
@@ -87,9 +87,27 @@
     .container {
         gap: 15px;
     }
+
+    #lista-itens div {
+        grid-template-columns: 1fr 1.5fr;
+        gap: 10px;
+        grid-template-areas:
+            "imagem nome"
+            "imagem descricao"
+            "imagem endereco"
+            "imagem botao";
+        align-items: center;
+    }
+    #lista-itens div figure img {
+        padding: 10px;
+    }
+    #lista-itens div figure:hover {
+        box-shadow: 0 0 50px #333;
+    }
+    
 }
 
-@media only screen and (min-width: 960px) {
+@media only screen and (min-width: 1025px) {
     .inicio-grid {
         grid-template-columns: 1fr 1fr;
     }
@@ -112,6 +130,13 @@
     }
     footer {
     grid-template-columns: 1fr 1fr 1fr;
+    }
+    #lista-itens {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    #lista-itens div figure:hover {
+        box-shadow: 0 0 50px #333;
     }
 
 }

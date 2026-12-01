@@ -731,3 +731,84 @@ dialog.modal-nivel::backdrop {
         transform: none;
     }
 }
+
+#mensagem-visita {
+    color: var(--azul-vivo);
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.area-intro h1,
+.area-intro p {
+    padding: 10px;
+    
+}
+
+#lista-itens div {
+    margin: 1rem 8px;
+    border: 1px solid var(--cinza-claro);
+    background-color: var(--azul-claro);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 
+    "nome"
+    "imagem"
+    "descricao"
+    "endereco"
+    "botao";
+}
+#lista-itens div h2 {
+    margin: 1rem 10px;
+    grid-area: nome;
+}
+#lista-itens div figure {
+    grid-area: imagem;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 300px;
+}
+
+#lista-itens div figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+#lista-itens div p {
+    margin: 1rem 10px;
+    grid-area: descricao;
+}
+#lista-itens div endereco {
+    margin: 1rem 10px;
+    grid-area: endereco;
+}
+#lista-itens div button {
+    background-color: var(--azul-profundo);
+    color: var(--branco);
+    margin: 0 auto;
+    padding: 10px;
+    width: 200px;
+    grid-area: botao;
+}
+#meu-modal {
+    padding: 20px;
+    width: min(90vw, 480px);
+    border-radius: 10px;
+    margin: 0 auto;
+    align-self: center;
+}
+::backdrop {
+    background-color: rgba(174, 184, 187, 0.75);
+}
+#titulo-modal {
+    padding: 10px;
+}
+#fechar-modal {
+    background-color: var(--azul-profundo);
+    color: var(--branco);
+    padding: 7px;
+    margin-top: 10px;
+}

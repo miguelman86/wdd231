@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre a Camara de Comercio Osasco</title>
     <meta name="description"
-        content="Diretorio das empresas que estaon asociadas a camara de comercio osasco, com os dados mais importentes de cada uma.">
+        content="Conheça os destaques, espaços e pontos de interesse que impulsionam a nossa comunidade e o comércio local.">
     <meta name="author" content="Miguel Jose Mansilla Avila">
     <link rel="icon" href="imagens/logo.ico">
     
@@ -15,9 +15,9 @@
         href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
     
-    <meta property="og:title" content="Associaçao da Camara de Comercio Osasco">
+    <meta property="og:title" content="Sobre a Camara de Comercio Osasco">
     <meta property="og:description"
-        content="Associaçao da Camara de Comercio Osasco. Um formulario com os dados das empressas que desejam unirse a Camara de Comercio Osasco">
+        content="Sobre a Camara de Comercio Osasco. Conheça os destaques, espaços e pontos de interesse que impulsionam a nossa comunidade e o comércio local.">
     <meta property="og:image" content="https://miguelman86.github.io/wdd231/camara/imagens/hero.webp">
     <meta property="og:url" content="https://miguelman86.github.io/wdd231/camara/">
     
@@ -26,6 +26,7 @@
     <link rel="stylesheet" href="estilos/telas-grandes.css">
     <script src="scripts/navegacao.js" defer></script>
     <script src="scripts/data.js" defer></script>
+    <script type="module" src="scripts/sobre.js"></script>
 </head>
 <body>
     <header>
@@ -46,7 +47,26 @@
     </header>
 
     <main>
-        
+        <div>
+            <section class="area-aviso" aria-live="polite">
+                <p id="mensagem-visita"></p>
+            </section>
+            
+            <section class="area-intro">
+                <h1>Sobre a Câmara</h1>
+                <p>Conheça os destaques, espaços e pontos de interesse que impulsionam a nossa comunidade e o comércio local.</p>
+                <div id="lista-itens"></div>
+            </section>
+            <dialog id="meu-modal">
+                <div>
+                    <h2 id="titulo-modal"></h2>
+                    <p id="historia-modal"></p>
+                    <button id="fechar-modal">Fechar</button>
+                </div>
+                
+            </dialog>
+        </div>        
+    
     </main>
 
     <footer>
