@@ -1,0 +1,163 @@
+@media screen and (min-width: 768px) {
+
+    /* Cabeçalho e navegação */
+    header,
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 32px;
+        text-align: left;
+    }
+
+    .cabecalho {
+        width: auto;
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    .cabecalho h1 {
+        font-size: 1.35rem;
+        flex: initial;
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+    #barra-navegacao {
+        display: block;
+        width: auto;
+    }
+
+    nav ul {
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+    }
+
+    nav a {
+        padding: 8px 16px;
+    }
+
+    /* Hero e introdução */
+    .hero {
+        padding: 64px 32px;
+    }
+
+    .hero h2 {
+        font-size: 2.35rem;
+    }
+
+    .hero p {
+        font-size: 1.06rem;
+    }
+
+    .introducao {
+        padding: 44px 32px;
+    }
+
+    .introducao img {
+        max-width: 720px;
+        margin: 24px auto 0;
+    }
+
+    /* Contêineres centralizados e seções em grid */
+    .importancia,
+    .conceitos,
+    .organizacao,
+    main>section:last-of-type:not(.introducao-economia):not(.beneficios-consumo) {
+        max-width: 1120px;
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .introducao-economia,
+    .necessidades-desejos,
+    .dicas-economia,
+    .beneficios-consumo,
+    .simulador-orcamento,
+    .formulario-plano,
+    .resposta-formulario,
+    .catalogo-secao {
+        max-width: 1120px;
+        margin: 28px auto 0;
+        padding: 28px;
+    }
+
+    .beneficios {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .beneficios article {
+        flex: 1;
+    }
+
+    .conceitos-container,
+    .organizacao,
+    .dicas-economia,
+    .beneficios-consumo,
+    .resumo-cards,
+    .catalogo-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .resumo-cards {
+        gap: 16px;
+    }
+
+    .catalogo-grid {
+        gap: 18px;
+    }
+
+    .necessidades-desejos,
+    .plano-form {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .conceitos-container article:last-child,
+    .organizacao h2,
+    .necessidades-desejos h2,
+    .dicas-economia h2,
+    .beneficios-consumo h2,
+    .filtro-economia,
+    .campo-observacoes,
+    .plano-form .acoes-simulador {
+        grid-column: 1 / -1;
+        margin-bottom: 0;
+    }
+
+    .organizacao {
+        align-items: start;
+    }
+
+    .organizacao article {
+        margin-bottom: 0;
+        height: 100%;
+    }
+
+    .necessidades-desejos article,
+    .dicas-economia article,
+    .beneficios-consumo article {
+        margin-top: 0;
+    }
+
+    /* Formulários no desktop */
+    .simulador-form {
+        display: grid;
+        grid-template-columns: 160px 1fr 180px auto;
+        align-items: end;
+        gap: 14px;
+    }
+
+    .acoes-simulador {
+        margin-top: 0;
+    }
+}

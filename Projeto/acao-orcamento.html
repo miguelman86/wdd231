@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finanças Inteligentes | Dados do Formulário</title>
+    <meta name="description"
+        content="Confirmação e exibição dos dados enviados no formulário de planejamento financeiro.">
+    <meta name="author" content="Miguel Jose Mansilla Avila">
+    <link rel="icon" href="imagens/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <meta property="og:title" content="Financas inteligentes | Dados do formulario">
+    <meta property="og:description"
+        content="Pagina de Dados do formulario de Finanças inteligentes. Onde aparecera a informaçao prenchida pelo usuario no formulario que esta no planejamento">
+    <meta property="og:image" content="https://miguelman86.github.io/wdd231/projeto/imagens/finanças-pessoais.webp">
+    <meta property="og:url" content="https://miguelman86.github.io/wdd231/projeto/">
+
+    <link rel="stylesheet" href="estilos/tela-pequena.css">
+    <link rel="stylesheet" href="estilos/tela-grande.css">
+    <script type="module" src="scripts/acao-orcamento.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="cabecalho">
+            <img src="imagens/logo.svg" alt="logo do site web">
+            <h1>Finanças Inteligentes</h1>
+            <button type="button" id="ham-btn" class="hamburger" aria-label="Abrir menu de navegação"
+                aria-expanded="false"></button>
+        </div>
+        <nav id="barra-navegacao" class="navegacao">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li class="ativo"><a href="planejamento.html" aria-current="page">Planejamento</a></li>
+                <li><a href="economia.html">Economia</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="resposta-formulario" aria-labelledby="titulo-resposta">
+            <h2 id="titulo-resposta">Dados Recebidos do Formulário</h2>
+            <p class="simulador-descricao">Confira abaixo as informações enviadas a partir da página de Planejamento.
+            </p>
+
+            <div id="dados-enviados" class="dados-enviados-box" aria-live="polite">
+                <p>Carregando informações...</p>
+            </div>
+
+            <div class="acoes-simulador">
+                <a href="planejamento.html" class="btn-secundario link-botao">Voltar ao Planejamento</a>
+                <a href="index.html" class="btn-primario link-botao">Ir para o Início</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Finanças Inteligentes</p>
+        <p>&copy; <span id="anoatual"></span> Miguel Jose Mansilla Avila</p>
+        <p id="ultimaAtualizacao"></p>
+    </footer>
+</body>
+
+</html>

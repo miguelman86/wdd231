@@ -1,0 +1,137 @@
+[
+    {
+        "id": 1,
+        "nome": "Reserva de Emergência Inicial",
+        "categoria": "Planejamento",
+        "tipo": "Necessidade",
+        "valorReferencia": 1500,
+        "prioridade": "Alta",
+        "dica": "Comece guardando um valor fixo todo mês até cobrir gastos essenciais de pelo menos 3 meses."
+    },
+    {
+        "id": 2,
+        "nome": "Aluguel ou Prestação da Moradia",
+        "categoria": "Planejamento",
+        "tipo": "Necessidade",
+        "valorReferencia": 900,
+        "prioridade": "Alta",
+        "dica": "Procure manter o custo com moradia equilibrado para não comprometer o restante do orçamento mensal."
+    },
+    {
+        "id": 3,
+        "nome": "Feira e Alimentação Básica",
+        "categoria": "Economia",
+        "tipo": "Necessidade",
+        "valorReferencia": 600,
+        "prioridade": "Alta",
+        "dica": "Leve uma lista de compras ao mercado e evite ir com fome para reduzir gastos por impulso."
+    },
+    {
+        "id": 4,
+        "nome": "Transporte para Trabalho ou Estudo",
+        "categoria": "Planejamento",
+        "tipo": "Necessidade",
+        "valorReferencia": 300,
+        "prioridade": "Alta",
+        "dica": "Compare passes, rotas e horários para prever exatamente quanto esse deslocamento consome por mês."
+    },
+    {
+        "id": 5,
+        "nome": "Energia Elétrica e Água",
+        "categoria": "Economia",
+        "tipo": "Necessidade",
+        "valorReferencia": 220,
+        "prioridade": "Alta",
+        "dica": "Desligue luzes e aparelhos em espera e acompanhe o consumo para evitar picos na fatura."
+    },
+    {
+        "id": 6,
+        "nome": "Internet e Plano de Dados",
+        "categoria": "Planejamento",
+        "tipo": "Necessidade",
+        "valorReferencia": 100,
+        "prioridade": "Média",
+        "dica": "Revise seu plano anualmente e negocie tarifas promocionais sem pagar por velocidade que não usa."
+    },
+    {
+        "id": 7,
+        "nome": "Prevenção de Dívidas no Cartão",
+        "categoria": "Planejamento",
+        "tipo": "Necessidade",
+        "valorReferencia": 400,
+        "prioridade": "Alta",
+        "dica": "Pague sempre o valor total da fatura até o vencimento para fugir dos juros rotativos elevados."
+    },
+    {
+        "id": 8,
+        "nome": "Meta de Quitação à Vista",
+        "categoria": "Planejamento",
+        "tipo": "Meta",
+        "valorReferencia": 800,
+        "prioridade": "Média",
+        "dica": "Divida o valor de metas como IPVA, material ou viagens em parcelas mensais guardadas antecipadamente."
+    },
+    {
+        "id": 9,
+        "nome": "Fundo de Saúde e Prevenção",
+        "categoria": "Planejamento",
+        "tipo": "Necessidade",
+        "valorReferencia": 250,
+        "prioridade": "Alta",
+        "dica": "Manter uma margem para consultas, exames ou medicamentos evita endividamento em imprevistos."
+    },
+    {
+        "id": 10,
+        "nome": "Revisão de Assinaturas e Serviços",
+        "categoria": "Economia",
+        "tipo": "Desejo",
+        "valorReferencia": 90,
+        "prioridade": "Média",
+        "dica": "Cancele streamings e assinaturas pouco usadas no mês; pequenas cobranças recorrentes somam bastante."
+    },
+    {
+        "id": 11,
+        "nome": "Lanche e Delivery por Impulso",
+        "categoria": "Economia",
+        "tipo": "Desejo",
+        "valorReferencia": 240,
+        "prioridade": "Média",
+        "dica": "Defina um teto mensal para delivery e compare o custo de preparar a refeição em casa."
+    },
+    {
+        "id": 12,
+        "nome": "Roupas de Marca e Moda Sazonal",
+        "categoria": "Economia",
+        "tipo": "Desejo",
+        "valorReferencia": 200,
+        "prioridade": "Baixa",
+        "dica": "Aplique a regra de esperar alguns dias antes de comprar peças não essenciais para validar o desejo."
+    },
+    {
+        "id": 13,
+        "nome": "Jogos, Videogame e Entretenimento",
+        "categoria": "Economia",
+        "tipo": "Desejo",
+        "valorReferencia": 150,
+        "prioridade": "Baixa",
+        "dica": "Separe uma verba fixa de lazer no orçamento para aproveitar o entretenimento sem culpa nem aperto."
+    },
+    {
+        "id": 14,
+        "nome": "Upgrade de Celular ou Eletrônicos",
+        "categoria": "Economia",
+        "tipo": "Desejo",
+        "valorReferencia": 1200,
+        "prioridade": "Baixa",
+        "dica": "Troque aparelhos apenas quando o atual deixar de atender à rotina ou exija reparos caros."
+    },
+    {
+        "id": 15,
+        "nome": "Capacitação e Livros de Finanças",
+        "categoria": "Conceitos",
+        "tipo": "Meta",
+        "valorReferencia": 120,
+        "prioridade": "Média",
+        "dica": "Investir em educação financeira e habilidades práticas amplia sua clareza e potencial de renda."
+    }
+]

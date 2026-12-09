@@ -1,0 +1,708 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --azul: #1634b9;
+    --azul-escuro: #10268a;
+    --verde: #0f4c29;
+    --verde-destaque: #1b7a43;
+    --verde-gradiente: #156436;
+    --branco: #ffffff;
+    --texto-escuro: #1f242c;
+    --texto-suave: #424b57;
+    --cinza-claro: #f3f5f8;
+    --fundo-suave: #f8fafc;
+    --borda: #cbd2d9;
+    --fundo-positivo: #e6f4ec;
+    --fundo-negativo: #fdecec;
+    --erro-vermelho: #991b1b;
+    --sombra-leve: 0 2px 8px rgba(16, 38, 138, 0.06);
+    --sombra-media: 0 10px 24px rgba(16, 38, 138, 0.1);
+    --raio-pequeno: 8px;
+    --raio-medio: 12px;
+}
+
+body {
+    background-color: var(--cinza-claro);
+    color: var(--texto-escuro);
+    font-family: "Roboto", Arial, sans-serif;
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Poppins", Arial, sans-serif;
+    line-height: 1.25;
+}
+
+main {
+    flex: 1;
+    padding-bottom: 32px;
+}
+
+/* Cabeçalho e navegação */
+header,
+footer {
+    background: linear-gradient(135deg, var(--azul-escuro), var(--azul));
+    color: var(--branco);
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 14px 16px;
+    gap: 12px;
+    box-shadow: var(--sombra-leve);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.cabecalho {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.cabecalho img {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+}
+
+.cabecalho h1 {
+    font-size: 1.2rem;
+    flex: 1;
+}
+
+.hamburger {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: var(--raio-pequeno);
+    color: var(--branco);
+    width: 44px;
+    height: 44px;
+    cursor: pointer;
+}
+
+.hamburger:hover {
+    background: rgba(255, 255, 255, 0.22);
+}
+
+.hamburger::after {
+    content: "\2630";
+    font-size: 1.5rem;
+}
+
+.hamburger.show::after {
+    content: "\00D7";
+    font-size: 1.8rem;
+}
+
+#barra-navegacao {
+    display: none;
+    width: 100%;
+}
+
+#barra-navegacao.show {
+    display: block;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 6px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--branco);
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 0.92rem;
+    font-weight: 600;
+    display: block;
+    padding: 10px 16px;
+    border-radius: var(--raio-pequeno);
+}
+
+nav a:hover,
+.ativo a,
+.ativo {
+    background-color: var(--verde);
+    color: var(--branco);
+    border-radius: var(--raio-pequeno);
+}
+
+/* Blocos e cartões reutilizáveis */
+.introducao-economia,
+.necessidades-desejos,
+.dicas-economia,
+.beneficios-consumo,
+.simulador-orcamento,
+.formulario-plano,
+.resposta-formulario,
+.catalogo-secao {
+    background-color: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: var(--raio-medio);
+    padding: 20px 18px;
+    margin: 22px 16px 0;
+    box-shadow: var(--sombra-leve);
+}
+
+.beneficios article,
+.conceitos-container article {
+    background-color: var(--branco);
+    border: 1px solid var(--borda);
+    border-top: 4px solid var(--azul);
+    border-radius: var(--raio-medio);
+    padding: 18px;
+    box-shadow: var(--sombra-leve);
+}
+
+.organizacao article {
+    background-color: var(--branco);
+    border: 1px solid var(--borda);
+    border-left: 4px solid var(--verde-destaque);
+    border-radius: var(--raio-medio);
+    padding: 18px;
+    margin-bottom: 14px;
+    box-shadow: var(--sombra-leve);
+}
+
+.necessidades-desejos article,
+.dicas-economia article,
+.beneficios-consumo article {
+    background-color: var(--fundo-suave);
+    border: 1px solid var(--borda);
+    border-radius: var(--raio-medio);
+    padding: 16px;
+    margin-top: 12px;
+}
+
+/* Títulos de seção e textos auxiliares */
+.introducao h2,
+.importancia h2,
+.conceitos h2,
+.planejamento h2,
+.organizacao h2,
+main>section:last-of-type:not(.introducao-economia):not(.beneficios-consumo) h2,
+.introducao-economia h2,
+.necessidades-desejos h2,
+.dicas-economia h2,
+.beneficios-consumo h2,
+.simulador-orcamento h2,
+.formulario-plano h2,
+.resposta-formulario h2,
+.catalogo-secao h2 {
+    color: var(--azul);
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.importancia article h3,
+.conceitos article h3,
+.organizacao article h3 {
+    color: var(--azul);
+    font-size: 1.08rem;
+    margin-bottom: 8px;
+}
+
+.necessidades-desejos article h3,
+.dicas-economia article h3,
+.beneficios-consumo article h3 {
+    color: var(--verde);
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+.importancia article p,
+.conceitos article p,
+.planejamento p,
+.simulador-descricao,
+.resumo-catalogo,
+.valor-referencia,
+.prioridade-item,
+.lista-vazia {
+    color: var(--texto-suave);
+    font-size: 0.95rem;
+}
+
+.simulador-descricao,
+.resumo-catalogo {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+/* Início */
+.hero {
+    background: var(--fundo-suave);
+    color: var(--verde);
+    text-align: center;
+    padding: 44px 20px;
+}
+
+.hero h2 {
+    font-size: 1.7rem;
+    max-width: 720px;
+    margin: 0 auto 12px;
+}
+
+.hero p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: var(--texto-escuro);
+}
+
+.hero a {
+    display: inline-block;
+    margin-top: 22px;
+    background-color: var(--verde-gradiente);
+    color: var(--branco);
+    text-decoration: none;
+    font-family: "Poppins", Arial, sans-serif;
+    padding: 12px 24px;
+    border-radius: var(--raio-pequeno);
+    font-weight: 700;
+    box-shadow: var(--sombra-leve);
+}
+
+.introducao,
+.planejamento {
+    background-color: var(--branco);
+    text-align: center;
+    padding: 32px 18px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.introducao p {
+    max-width: 760px;
+    margin: 0 auto 12px;
+}
+
+.introducao img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: var(--raio-medio);
+    box-shadow: var(--sombra-media);
+    margin-top: 20px;
+}
+
+.importancia,
+.conceitos,
+.organizacao,
+main>section:last-of-type:not(.introducao-economia):not(.beneficios-consumo) {
+    padding: 24px 16px 8px;
+}
+
+.beneficios,
+.conceitos-container {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--branco);
+    border-radius: var(--raio-medio);
+    overflow: hidden;
+    box-shadow: var(--sombra-leve);
+    margin: 12px 0;
+}
+
+th,
+td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--borda);
+    font-size: 0.95rem;
+}
+
+thead {
+    background-color: var(--azul);
+    color: var(--branco);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--fundo-suave);
+}
+
+.conceitos tbody tr:last-child,
+table:not(.tabela-lancamentos) tbody tr:last-child {
+    background-color: var(--fundo-positivo);
+    color: var(--verde);
+    font-weight: 700;
+}
+
+.tabela-wrapper {
+    overflow-x: auto;
+}
+
+.lista-vazia {
+    text-align: center;
+    font-style: italic;
+    padding: 18px 12px;
+}
+
+/* Formulários e botões */
+.simulador-form,
+.plano-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.campo-simulador {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo-simulador label {
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+.campo-simulador input,
+.campo-simulador select,
+.campo-simulador textarea {
+    padding: 10px 12px;
+    border: 1px solid var(--borda);
+    border-radius: var(--raio-pequeno);
+    font-family: "Roboto", Arial, sans-serif;
+    font-size: 0.98rem;
+    color: var(--texto-escuro);
+    background-color: var(--fundo-suave);
+}
+
+.campo-simulador textarea {
+    resize: vertical;
+}
+
+.campo-simulador :is(input, select, textarea):focus {
+    outline: 2px solid var(--azul);
+    outline-offset: 1px;
+    background-color: var(--branco);
+}
+
+.acoes-simulador,
+.filtro-economia {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.filtro-economia {
+    justify-content: center;
+    margin-bottom: 14px;
+}
+
+.btn-primario,
+.btn-secundario,
+.filtro-btn {
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 0.88rem;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: var(--raio-pequeno);
+    cursor: pointer;
+    border: 1px solid transparent;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-primario {
+    background-color: var(--verde);
+    color: var(--branco);
+}
+
+.btn-primario:hover {
+    background-color: var(--verde-destaque);
+}
+
+.btn-secundario,
+.filtro-btn {
+    background-color: var(--fundo-suave);
+    color: var(--azul);
+    border-color: var(--borda);
+}
+
+.filtro-btn {
+    padding: 8px 14px;
+    color: var(--texto-escuro);
+}
+
+.btn-secundario:hover,
+.filtro-btn:hover {
+    background-color: #e9eff6;
+}
+
+.filtro-btn.ativo-filtro {
+    background-color: var(--azul);
+    color: var(--branco);
+    border-color: var(--azul);
+}
+
+.oculto-filtro {
+    display: none;
+}
+
+.btn-remover {
+    background: transparent;
+    border: 1px solid #e4b4b0;
+    color: var(--erro-vermelho);
+    border-radius: var(--raio-pequeno);
+    padding: 5px 10px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-remover:hover {
+    background-color: var(--erro-vermelho);
+    color: var(--branco);
+}
+
+/* Resumo, mensagens e etiquetas */
+.erro-simulador,
+.resumo-card.saldo-negativo,
+.tag-despesa {
+    background-color: var(--fundo-negativo);
+    color: var(--erro-vermelho);
+}
+
+.erro-simulador {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: var(--raio-pequeno);
+    border-left: 4px solid var(--erro-vermelho);
+    font-size: 0.92rem;
+    font-weight: 500;
+}
+
+.resumo-cards {
+    display: grid;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.resumo-card {
+    background-color: var(--fundo-suave);
+    border: 1px solid var(--borda);
+    border-left: 4px solid var(--azul);
+    border-radius: var(--raio-pequeno);
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.resumo-card span {
+    font-size: 0.84rem;
+    color: var(--texto-suave);
+}
+
+.resumo-card strong {
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 1.15rem;
+}
+
+.card-receita,
+.resumo-card.saldo-positivo {
+    border-left-color: var(--verde);
+}
+
+.card-receita strong,
+.resumo-card.saldo-positivo strong,
+.tag-receita,
+.badge-tipo-item {
+    color: var(--verde);
+}
+
+.card-despesa,
+.resumo-card.saldo-negativo {
+    border-left-color: var(--erro-vermelho);
+}
+
+.card-despesa strong,
+.resumo-card.saldo-negativo strong {
+    color: var(--erro-vermelho);
+}
+
+.tag-tipo,
+.badge-categoria,
+.badge-tipo-item {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.tag-receita,
+.badge-tipo-item {
+    background-color: var(--fundo-positivo);
+}
+
+.tag-despesa {
+    background-color: var(--fundo-negativo);
+}
+
+.badge-categoria {
+    background-color: #e6ecff;
+    color: var(--azul);
+}
+
+.mensagem-simulador,
+.dados-enviados-box {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: var(--raio-pequeno);
+    background-color: var(--fundo-suave);
+    border-left: 4px solid var(--azul);
+    font-size: 0.94rem;
+}
+
+.dados-enviados-box {
+    border: 1px solid var(--borda);
+    border-left: 4px solid var(--verde);
+    padding: 16px;
+    margin: 16px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.item-dado {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.item-dado:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.item-dado span {
+    font-size: 0.82rem;
+    color: var(--texto-suave);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.item-dado strong {
+    word-break: break-word;
+}
+
+/* Catálogo e modal */
+.catalogo-grid {
+    display: grid;
+    gap: 14px;
+}
+
+.card-item-catalogo {
+    background-color: var(--fundo-suave);
+    border: 1px solid var(--borda);
+    border-top: 4px solid var(--verde);
+    border-radius: var(--raio-pequeno);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.card-topo {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.btn-detalhes-item {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.modal-financeiro {
+    margin: auto;
+    border: 1px solid var(--borda);
+    border-radius: var(--raio-medio);
+    padding: 0;
+    max-width: 480px;
+    width: calc(100% - 32px);
+    box-shadow: var(--sombra-media);
+    background-color: var(--branco);
+    color: var(--texto-escuro);
+}
+
+.modal-financeiro::backdrop {
+    background: rgba(16, 38, 138, 0.45);
+}
+
+.modal-conteudo {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.modal-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.modal-cabecalho h3 {
+    color: var(--azul);
+}
+
+.btn-fechar-modal {
+    background: var(--fundo-suave);
+    border: 1px solid var(--borda);
+    border-radius: var(--raio-pequeno);
+    width: 36px;
+    height: 36px;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px 16px;
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+footer p:first-child {
+    font-family: "Poppins", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+}

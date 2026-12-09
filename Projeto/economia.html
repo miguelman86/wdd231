@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finanças Inteligentes | Economia</title>
+    <meta name="description" content="Aprenda a economizar dinheiro, diferenciar necessidades de desejos e praticar o consumo consciente.">
+    <meta name="author" content="Miguel Jose Mansilla Avila">
+    <link rel="icon" href="imagens/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <meta property="og:title" content="Finança inteligente | Economia">
+    <meta property="og:description"
+        content="Pagina Economisar de Finanças inteligentes. Onde as pessoas aprenderam como economisar seu dinheiro.">
+    <meta property="og:image" content="https://miguelman86.github.io/wdd231/projeto/imagens/finanças-pessoais.webp">
+    <meta property="og:url" content="https://miguelman86.github.io/wdd231/projeto/">
+    
+    <link rel="stylesheet" href="estilos/tela-pequena.css">
+    <link rel="stylesheet" href="estilos/tela-grande.css">
+    <script type="module" src="scripts/economia.js"></script>
+</head>
+<body>
+    <header>
+        <div class="cabecalho">
+            <img src="imagens/logo.svg" alt="logo do site web">
+            <h1>Finanças Inteligentes</h1>
+            <button type="button" id="ham-btn" class="hamburger" aria-label="Abrir menu de navegação"
+            aria-expanded="false"></button>
+        </div>
+        <nav id="barra-navegacao" class="navegacao">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="planejamento.html">Planejamento</a></li>
+                <li class="ativo"><a href="economia.html" aria-current="page">Economia</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="introducao-economia">
+            <h2>Introdução à economia e ao consumo consciente</h2>
+            <p><strong>O que significa economizar dinheiro?</strong> Economizar dinheiro significa 
+                gastar menos do que você recebe e guardar parte dessa diferença.</p>
+            <p><strong>O que é consumo consciente?</strong> Consumo consciente é decidir cada compra 
+                pensando na real necessidade, no impacto no seu orçamento e no efeito sobre o
+            meio ambiente e a sociedade.</p>
+            <p><strong>Como essas práticas ajudam na vida financeira?</strong> Proteção contra imprevistos e prevenção de dívidas. </p>
+            <p>Realização de objetivos e redução do estresse financeiro.</p>
+        </section>
+
+        <section class="necessidades-desejos">
+            <h2>Diferença entre necessidades e desejos</h2>
+            <div class="filtro-economia" role="group" aria-label="Filtrar cartões de necessidades e desejos">
+                <button type="button" class="filtro-btn ativo-filtro" data-filtro="todos" aria-pressed="true">Todos</button>
+                <button type="button" class="filtro-btn" data-filtro="necessidades" aria-pressed="false">Necessidades</button>
+                <button type="button" class="filtro-btn" data-filtro="desejos" aria-pressed="false">Desejos</button>
+            </div>
+            <article>
+                <h3>Necessidades</h3>
+                <p><strong>O que são necessidades?</strong> Necessidades são os gastos básicos para manter a saúde, a segurança e o funcionamento mínimo da rotina.</p>
+                <p><strong>Exemplos:</strong> alimentação, moradia, saúde e transporte.</p>
+            </article>
+            <article>
+                <h3>Desejos</h3>
+                <p><strong>O que são desejos?</strong> Desejos são compras ou experiências que trazem conforto, prazer, status ou praticidade extra, mas não são essenciais
+                para sobreviver ou manter o básico.</p>
+                <p><strong>Exemplos:</strong> videogame, roupas de marca, celular novo e lazer.</p>
+            </article>
+        </section>
+
+        <section class="dicas-economia">
+            <h2>Dicas para economizar dinheiro</h2>
+            <article>
+                <h3>Planeje suas compras</h3>
+                <p> <strong>Compre com intenção, não no impulso.</strong>
+                Em vez de decidir na hora, transforme compras em rotina pensada.</p>
+            </article>
+            <article>
+                <h3>Evite desperdícios</h3>
+                <p><strong>Aproveite melhor o que já paga e tem.</strong>
+                Reduzir perdas evita pagar duas vezes pelo mesmo recurso.</p>
+            </article>
+            <article>
+                <h3>Estabeleça um orçamento</h3>
+                <p><strong>Dê um teto claro para cada área.</strong>
+                Um orçamento funciona como um mapa com limites combinados com você mesmo.</p>
+            </article>
+        </section>
+
+        <section class="beneficios-consumo">
+            <h2>Benefícios do consumo consciente</h2>
+            <article>
+                <h3>Melhor controle financeiro</h3>
+                <p><strong>Mais previsibilidade sem apertos inesperados.</strong> Em vez de correr atrás do prejuízo no fim do mês, você comanda para onde o dinheiro vai.</p>
+            </article>
+            <article>
+                <h3>Preservação do meio ambiente</h3>
+                <p><strong>Menos pressão sobre os recursos naturais.</strong> Quando você compra só o que realmente faz sentido e evita desperdício, a extração e o descarte diminuem.</p>
+            </article>
+            <article>
+                <h3>Mais qualidade de vida</h3>
+                <p><strong>Decisões alinhadas ao que importa de verdade.</strong> Com menos excessos e menos correria por compras supérfluas, sobra espaço para o bem-estar real.</p>
+            </article>
+        </section>
+
+        
+    </main>
+
+    <footer>
+        <p>Finanças Inteligentes</p>
+        <p>&copy; <span id="anoatual"></span> Miguel Jose Mansilla Avila </p>
+        <p id="ultimaAtualizacao"></p>
+    </footer>
+    
+</body>
+</html>

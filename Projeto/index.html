@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finanças Inteligentes | Início</title>
+    <meta name="description" content="Aprenda sobre educação financeira, planejamento e economia pessoal. Descubra a importância da educação financeira e os conceitos básicos das finanças pessoais.">
+    <meta name="author" content="Miguel Jose Mansilla Avila">
+    <link rel="icon" href="imagens/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <meta property="og:title" content="Financas inteligentes">
+    <meta property="og:description"
+        content="Pagina principal de Finanças inteligentes. Onde as pessoas aprenderam sobre a educaçao financeira e porque é importante">
+    <meta property="og:image" content="https://miguelman86.github.io/wdd231/projeto/imagens/finanças-pessoais.webp">
+    <meta property="og:url" content="https://miguelman86.github.io/wdd231/projeto/">
+
+    <link rel="stylesheet" href="estilos/tela-pequena.css">
+    <link rel="stylesheet" href="estilos/tela-grande.css">
+    <script type="module"  src="scripts/inicio.js"></script>
+</head>
+<body>
+    <header>
+        <div class="cabecalho">
+            <img src="imagens/logo.svg" alt="logo do site web">
+            <h1>Finanças Inteligentes</h1>
+            <button type="button" id="ham-btn" class="hamburger" aria-label="Abrir menu de navegação" aria-expanded="false"></button>
+        </div>
+        <nav id="barra-navegacao" class="navegacao">
+            <ul>
+                <li class="ativo"><a href="index.html" aria-current="page">Início</a></li>
+                <li><a href="planejamento.html">Planejamento</a></li>
+                <li><a href="economia.html">Economia</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h2>Organize seu dinheiro, transforme seu futuro.</h2>
+            <p><strong>Mais clareza para o seu bolso, mais tranquilidade para a sua vida.</strong>            
+            Criamos este site com um objetivo claro: ajudar você a organizar suas finanças pessoais de forma simples e prática.
+            Aprenda a controlar seus gastos, planejar suas metas e fazer o seu dinheiro trabalhar a seu favor.</p>
+            <a href="planejamento.html">Comece agora</a>
+        </section>
+
+        <section class="introducao">
+            <h2>O que é Educação Financeira?</h2>
+            <p>Educação financeira é o conhecimento que nos ajuda a administrar melhor o nosso dinheiro. Por meio dela, aprendemos a
+            organizar receitas e despesas, planejar objetivos e tomar decisões financeiras mais conscientes.</p>
+            <p>Seu objetivo não é apenas economizar dinheiro, mas também desenvolver hábitos que contribuam para uma vida financeira
+            mais equilibrada.</p>
+            <img src="imagens/finanças-pessoais.webp" alt="Calculadora e caderno utilizados no planejamento financeiro">
+
+        </section>
+
+        <section class="importancia">
+            <h2>Por que a Educação Financeira é importante?</h2>
+            <div class="beneficios">
+                <article>
+                    <h3>Organização financeira</h3>
+                    <p>Ajuda a acompanhar receitas e despesas, permitindo entender melhor como o dinheiro está sendo utilizado.</p>
+                </article>
+                <article>
+                    <h3>Realização de objetivos</h3>
+                    <p>Permite estabelecer metas e planejar como guardar dinheiro para alcançar objetivos pessoais.</p>
+                </article>
+                <article>
+                    <h3>Decisões conscientes</h3>
+                    <p>Ajuda a avaliar compras, evitar gastos desnecessários e tomar decisões mais responsáveis.</p>
+                </article>
+            </div>
+
+        </section>
+
+        <section class="conceitos">
+            <h2>Conheça os conceitos básicos</h2>
+            <div class="conceitos-container">
+
+                <article>
+                    <h3>Receitas</h3>
+                    <p>Todo dinheiro que uma pessoa recebe, como salário, pagamento por serviços ou outras fontes de renda.</p>
+                </article>
+                <article>
+                    <h3>Despesas</h3>
+                    <p>São os gastos necessários ou opcionais, como alimentação, transporte, moradia e lazer.</p>
+                </article>
+                <article>
+                    <h3>Saldo</h3>
+                    <p>É a diferença entre o total de receitas e o total de despesas em determinado período.</p>
+                </article>
+                <article>
+                    <h3>Exemplo prático</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Descrição</th>
+                                <th>Valor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Receitas</th>
+                                <td>R$ 3000</td>
+                            </tr>
+                            <tr>
+                                <th>Despesas</th>
+                                <td>R$ 2200</td>
+                            </tr>
+                            <tr>
+                                <th>Saldo</th>
+                                <td>R$ 800</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p>O cálculo é: R$ 3000 - R$ 2200 = R$ 800</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="catalogo-secao" aria-labelledby="titulo-catalogo">
+            <h2 id="titulo-catalogo">Guia Interativo de Itens Financeiros</h2>
+            <p class="simulador-descricao">Explore os 15 itens do nosso JSON local, filtre por categoria e clique em qualquer
+                cartão para abrir os detalhes no modal.</p>
+        
+            <div class="filtro-economia" role="group" aria-label="Filtrar guia financeiro por categoria">
+                <button type="button" class="filtro-btn btn-categoria-catalogo ativo-filtro" data-categoria="Todos"
+                    aria-pressed="true">Todos</button>
+                <button type="button" class="filtro-btn btn-categoria-catalogo" data-categoria="Planejamento"
+                    aria-pressed="false">Planejamento</button>
+                <button type="button" class="filtro-btn btn-categoria-catalogo" data-categoria="Economia"
+                    aria-pressed="false">Economia</button>
+                <button type="button" class="filtro-btn btn-categoria-catalogo" data-categoria="Conceitos"
+                    aria-pressed="false">Conceitos</button>
+            </div>
+        
+            <p id="resumo-catalogo" class="resumo-catalogo" aria-live="polite"></p>
+        
+            <div id="catalogo-dinamico" class="catalogo-grid"></div>
+        </section>
+        
+        <dialog id="modal-detalhe-item" class="modal-financeiro" aria-labelledby="modal-titulo">
+            <div class="modal-conteudo">
+                <div class="modal-cabecalho">
+                    <h3 id="modal-titulo">Detalhes do Item</h3>
+                    <button type="button" id="btn-fechar-modal" class="btn-fechar-modal"
+                        aria-label="Fechar janela modal">&times;</button>
+                </div>
+                <p><strong>Categoria:</strong> <span id="modal-categoria"></span></p>
+                <p><strong>Tipo:</strong> <span id="modal-tipo"></span></p>
+                <p><strong>Valor de referência:</strong> <span id="modal-valor"></span></p>
+                <p><strong>Prioridade:</strong> <span id="modal-prioridade"></span></p>
+                <p><strong>Orientação prática:</strong> <span id="modal-dica"></span></p>
+            </div>
+        </dialog>
+
+    </main>
+    <footer>
+        <p>Finanças Inteligentes</p>
+        <p>&copy; <span id="anoatual"></span> Miguel Jose Mansilla Avila </p>
+        <p id="ultimaAtualizacao"></p>
+    </footer>
+    
+</body>
+</html>

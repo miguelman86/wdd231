@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    
+    <linearGradient id="emeraldGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+
+    
+    <linearGradient id="techGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    
+    <filter id="softShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  
+  <rect x="16" y="16" width="88" height="88" rx="22" fill="#0F172A" filter="url(#softShadow)" />
+  <rect x="17" y="17" width="86" height="86" rx="21" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <g stroke="#334155" stroke-width="1.5" fill="none" stroke-linecap="round">
+    <path d="M 32 42 L 44 42 L 50 36" />
+    <circle cx="51" cy="35" r="2" fill="#38BDF8" stroke="none" />
+    <path d="M 88 78 L 76 78 L 70 84" />
+    <circle cx="69" cy="85" r="2" fill="#10B981" stroke="none" />
+  </g>
+
+  
+  <rect x="34" y="66" width="10" height="20" rx="3" fill="url(#techGrad)" opacity="0.85" />
+  <rect x="50" y="54" width="10" height="32" rx="3" fill="url(#techGrad)" />
+  <rect x="66" y="40" width="10" height="46" rx="3" fill="url(#emeraldGrad)" />
+
+  
+  <path d="M 34 56 L 52 44 L 68 32 L 84 26" fill="none" stroke="#F8FAFC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <path d="M 84 19 L 86 24 L 91 26 L 86 28 L 84 33 L 82 28 L 77 26 L 82 24 Z" fill="#38BDF8" />
+</svg>

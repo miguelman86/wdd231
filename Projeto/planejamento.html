@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finanças Inteligentes | Planejamento</title>
+    <meta name="description" content="Aprenda a organizar suas finanças pessoais, controlar receitas e despesas e estabelecer metas financeiras.">
+    <meta name="author" content="Miguel Jose Mansilla Avila">
+    <link rel="icon" href="imagens/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <meta property="og:title" content="Financas inteligentes | Planejamento">
+    <meta property="og:description"
+        content="Pagina Planejamento de Finanças inteligentes. Onde as pessoas aprenderam a organizar suas finanças e aprenderam a fazer um planejamento do uso de seu dinheiro">
+    <meta property="og:image" content="https://miguelman86.github.io/wdd231/projeto/imagens/finanças-pessoais.webp">
+    <meta property="og:url" content="https://miguelman86.github.io/wdd231/projeto/">
+
+    <link rel="stylesheet" href="estilos/tela-pequena.css">
+    <link rel="stylesheet" href="estilos/tela-grande.css">
+    <script type="module" src="scripts/planejamento.js"></script>
+</head>
+<body>
+    <header>
+        <div class="cabecalho">
+            <img src="imagens/logo.svg" alt="logo do site web">
+            <h1>Finanças Inteligentes</h1>
+            <button type="button" id="ham-btn" class="hamburger" aria-label="Abrir menu de navegação"
+                aria-expanded="false"></button>
+        </div>
+        <nav id="barra-navegacao" class="navegacao">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li class="ativo"><a href="planejamento.html" aria-current="page">Planejamento</a></li>
+                <li><a href="economia.html">Economia</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="planejamento">
+            <h2>Planejamento e Organização Financeira</h2>
+            <p>
+                O planejamento financeiro é uma ferramenta importante
+                para organizar o dinheiro, controlar despesas e alcançar
+                objetivos pessoais.
+            </p>
+        </section>
+        <section class="organizacao">
+            <h2>Como organizar suas finanças?</h2>
+            <article>
+                <h3>Controle de receitas</h3>
+                <p>Receitas são todo o dinheiro que entra para você em um período — como salário, vendas, serviços extras ou rendimentos de
+                investimentos.             
+                Acompanhar cada entrada importa porque mostra de onde o dinheiro vem, evita achar que uma renda extra vai se repetir
+                todo mês e ajuda você a planejar gastos, reservas e metas com base no que realmente recebe.</p>
+            </article>
+            <article>
+                <h3>Controle de despesas</h3>
+                <p>Despesas são todo o dinheiro que sai para pagar contas, 
+                    comprar itens ou manter a sua rotina e os seus objetivos.
+                </p>
+                <p>
+                    <strong>Exemplos:</strong> aluguel ou prestação da casa, condomínio, energia elétrica,
+                     água, internet, plano de saúde e mensalidade escolar.
+                </p>
+                <p>
+                    <strong>Por que é importante?</strong> Evita gastar mais do que entra, mostra para onde 
+                    o dinheiro está indo, ajuda a cortar excessos sem sofrimento, abre espaço para reservas e metas.
+                </p>
+            </article>
+            <article>
+                <h3>Definição de metas financeiras</h3>
+                <p>Uma meta financeira é um objetivo específico que você define para o seu dinheiro, com um 
+                    valor definido e um prazo para acontecer. Em vez de apenas "tentar guardar dinheiro", 
+                    você decide exatamente quanto precisa juntar, para quê e até quando.</p>
+                <p><strong>Exemplo:</strong> Montar uma reserva inicial de emergência, quitar uma dívida 
+                    no cartão de crédito, pagar o IPVA à vista ou juntar
+                dinheiro para uma viagem no fim do ano.</p>
+                <p><strong>Como estabelecer metas ajuda na organização do dinheiro?</strong> 
+                Dá um destino claro para cada real, ajuda a priorizar e cortar impulsos, transforma 
+                grandes objetivos em passos menores, mantém a disciplina e mostra progresso.</p>
+            </article>          
+           
+        </section>
+        <section>
+            <h2>Exemplo de planejamento financeiro</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Descrição</th>
+                        <th>Receitas</th>
+                        <th>Despesas</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Salário</th>
+                        <td>R$ 3000</td>
+                        <td>--</td>
+                    </tr>
+                    <tr>
+                        <th>Moradia</th>
+                        <td>--</td>
+                        <td>R$ 900</td>
+                    </tr>
+                    <tr>
+                        <th>Alimentação</th>
+                        <td>--</td>
+                        <td>R$ 600</td>
+                    </tr>
+                    <tr>
+                        <th>Transporte</th>
+                        <td>--</td>
+                        <td>R$ 300</td>
+                    </tr>
+                    <tr>
+                        <th>Saldo</th>
+                        <td>R$ 1200</td>
+                        <td>--</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="simulador-orcamento" aria-labelledby="titulo-simulador">
+            <h2 id="titulo-simulador">Simulador de Orçamento Pessoal</h2>
+            <p class="simulador-descricao">Adicione suas receitas e despesas para acompanhar exatamente para onde o seu dinheiro
+                está indo.</p>
+        
+            <form id="form-lancamento" class="simulador-form" novalidate>
+                <div class="campo-simulador">
+                    <label for="tipo-lancamento">Tipo</label>
+                    <select id="tipo-lancamento" name="tipo">
+                        <option value="receita">Receita (+)</option>
+                        <option value="despesa" selected>Despesa (-)</option>
+                    </select>
+                </div>
+        
+                <div class="campo-simulador">
+                    <label for="descricao-lancamento">Descrição (onde foi usado)</label>
+                    <input type="text" id="descricao-lancamento" name="descricao"
+                        placeholder="Ex.: Salário, Mercado, Aluguel..." required>
+                </div>
+        
+                <div class="campo-simulador">
+                    <label for="valor-lancamento">Valor (R$)</label>
+                    <input type="number" id="valor-lancamento" name="valor" min="0.01" step="0.01" placeholder="Ex.: 250.00"
+                        required>
+                </div>
+        
+                <div class="acoes-simulador">
+                    <button type="submit" class="btn-primario">Adicionar item</button>
+                    <button type="button" id="btn-exemplo-simulador" class="btn-secundario">Carregar exemplo</button>
+                    <button type="button" id="btn-limpar-simulador" class="btn-secundario">Limpar lista</button>
+                </div>
+            </form>
+        
+            <p id="erro-simulador" class="erro-simulador" role="alert" hidden></p>
+        
+            <div class="resumo-cards" aria-live="polite">
+                <div class="resumo-card card-receita">
+                    <span>Total de Receitas</span>
+                    <strong id="total-receitas">R$ 0,00</strong>
+                </div>
+                <div class="resumo-card card-despesa">
+                    <span>Total de Despesas</span>
+                    <strong id="total-despesas">R$ 0,00</strong>
+                </div>
+                <div class="resumo-card card-saldo" id="card-saldo">
+                    <span>Saldo Atual (<span id="percentual-comprometido">0,0%</span> comprometido)</span>
+                    <strong id="valor-saldo">R$ 0,00</strong>
+                </div>
+            </div>
+        
+            <div class="tabela-wrapper">
+                <table class="tabela-lancamentos">
+                    <thead>
+                        <tr>
+                            <th>Descrição</th>
+                            <th>Tipo</th>
+                            <th>Valor</th>
+                            <th>Ação</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista-lancamentos">
+                        <tr>
+                            <td colspan="4" class="lista-vazia">Nenhum item adicionado ainda. Use o formulário acima para
+                                começar.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        
+            <p id="mensagem-simulador" class="mensagem-simulador" role="status" aria-live="polite">
+                Adicione uma receita e suas despesas para visualizar seu saldo.
+            </p>
+        </section>
+        <section class="formulario-plano" aria-labelledby="titulo-formulario-plano">
+            <h2 id="titulo-formulario-plano">Solicitar Resumo de Planejamento</h2>
+            <p class="simulador-descricao">Preencha seus dados e sua meta principal para visualizar o envio na página de
+                confirmação do formulário.</p>
+        
+            <form id="form-plano" class="plano-form" action="acao-orcamento.html" method="get">
+                <div class="campo-simulador">
+                    <label for="nome-usuario">Nome completo</label>
+                    <input type="text" id="nome-usuario" name="nome" required autocomplete="name"
+                        placeholder="Ex.: Miguel Avila">
+                </div>
+        
+                <div class="campo-simulador">
+                    <label for="email-usuario">E-mail</label>
+                    <input type="email" id="email-usuario" name="email" required autocomplete="email"
+                        placeholder="Ex.: miguel@exemplo.com">
+                </div>
+        
+                <div class="campo-simulador">
+                    <label for="meta-objetivo">Objetivo financeiro principal</label>
+                    <select id="meta-objetivo" name="objetivo" required>
+                        <option value="">Selecione um objetivo</option>
+                        <option value="Reserva de emergência">Reserva de emergência</option>
+                        <option value="Quitar dívidas">Quitar dívidas</option>
+                        <option value="Comprar à vista / Meta pessoal">Comprar à vista / Meta pessoal</option>
+                        <option value="Organizar gastos mensais">Organizar gastos mensais</option>
+                    </select>
+                </div>
+        
+                <div class="campo-simulador">
+                    <label for="valor-meta">Valor estimado da meta (R$)</label>
+                    <input type="number" id="valor-meta" name="valorMeta" min="1" step="0.01" required
+                        placeholder="Ex.: 5000.00">
+                </div>
+        
+                <div class="campo-simulador campo-observacoes">
+                    <label for="observacoes-plano">Observações sobre seu orçamento</label>
+                    <textarea id="observacoes-plano" name="observacoes" rows="3"
+                        placeholder="Ex.: Quero guardar um valor fixo todo mês após pagar moradia e alimentação."></textarea>
+                </div>
+        
+                <div class="acoes-simulador">
+                    <button type="submit" class="btn-primario">Enviar solicitação</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Finanças Inteligentes</p>
+        <p>&copy; <span id="anoatual"></span> Miguel Jose Mansilla Avila </p>
+        <p id="ultimaAtualizacao"></p>
+    </footer>
+
+    
+</body>
+</html>
