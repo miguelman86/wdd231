@@ -5,6 +5,15 @@ export function formatarMoedaBRL(valor) {
     });
 }
 
+export function escaparHTML(texto) {
+    return String(texto ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#39;");
+}
+
 export function atualizarRodape() {
     const hoje = new Date();
     const ano = document.querySelector("#anoatual");

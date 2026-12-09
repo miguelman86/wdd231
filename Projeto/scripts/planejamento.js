@@ -1,7 +1,8 @@
 import {
     atualizarRodape,
     configurarMenuHamburguer,
-    formatarMoedaBRL
+    formatarMoedaBRL,
+    escaparHTML
 } from "./comum.js";
 
 const CHAVE_LANCAMENTOS = "financas_inteligentes_lancamentos";
@@ -71,11 +72,12 @@ function configurarSimuladorOrcamento() {
         } else {
             lancamentos.forEach((item) => {
                 const tr = document.createElement("tr");
+                const descricaoSegura = escaparHTML(item.descricao);
                 tr.innerHTML = `
-                    <td>${item.descricao}</td>
+                    <td>${descricaoSegura}</td>
                     <td><span class="tag-tipo ${item.tipo === "receita" ? "tag-receita" : "tag-despesa"}">${item.tipo === "receita" ? "Receita" : "Despesa"}</span></td>
                     <td>${formatarMoedaBRL(item.valor)}</td>
-                    <td><button type="button" class="btn-remover" aria-label="Remover ${item.descricao}">Remover</button></td>
+                    <td><button type="button" class="btn-remover" aria-label="Remover ${descricaoSegura}">Remover</button></td>
                 `;
 
                 tr.querySelector(".btn-remover").addEventListener("click", () => {
@@ -131,7 +133,8 @@ function configurarSimuladorOrcamento() {
 
         const tipo = selectTipo.value === "receita" ? "receita" : "despesa";
         const descricao = inputDescricao.value.trim();
-        const valor = Number.parseFloat(inputValor.value);
+        const valorTexto = inputValor.value.trim();
+        const valor = valorTexto === "" ? Number.NaN : Number(valorTexto);
 
         if (!descricao) {
             mostrarErro("Informe em que o dinheiro entrou ou foi gasto (ex.: Salário, Mercado).");
@@ -140,7 +143,7 @@ function configurarSimuladorOrcamento() {
         }
 
         if (!Number.isFinite(valor) || valor <= 0) {
-            mostrarErro("Digite um valor maior que zero.");
+            mostrarErro("Digite um valor numérico válido maior que zero.");
             inputValor.focus();
             return;
         }

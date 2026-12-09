@@ -1,7 +1,8 @@
 import {
     atualizarRodape,
     configurarMenuHamburguer,
-    formatarMoedaBRL
+    formatarMoedaBRL,
+    escaparHTML
 } from "./comum.js";
 import {
     buscarItensFinanceiros,
@@ -69,12 +70,12 @@ async function configurarCatalogoDinamico() {
             cartao.className = "card-item-catalogo";
             cartao.innerHTML = `
                 <div class="card-topo">
-                    <span class="badge-categoria">${item.categoria}</span>
-                    <span class="badge-tipo-item">${item.tipo}</span>
+                    <span class="badge-categoria">${escaparHTML(item.categoria)}</span>
+                    <span class="badge-tipo-item">${escaparHTML(item.tipo)}</span>
                 </div>
-                <h3>${item.nome}</h3>
+                <h3>${escaparHTML(item.nome)}</h3>
                 <p class="valor-referencia">Referência: <strong>${formatarMoedaBRL(item.valorReferencia)}</strong></p>
-                <p class="prioridade-item">Prioridade: <span>${item.prioridade}</span></p>
+                <p class="prioridade-item">Prioridade: <span>${escaparHTML(item.prioridade)}</span></p>
                 <button type="button" class="btn-secundario btn-detalhes-item">Ver detalhes e dica</button>
             `;
 

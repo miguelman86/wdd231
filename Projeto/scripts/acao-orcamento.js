@@ -1,7 +1,8 @@
 import {
     atualizarRodape,
     configurarMenuHamburguer,
-    formatarMoedaBRL
+    formatarMoedaBRL,
+    escaparHTML
 } from "./comum.js";
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -28,16 +29,16 @@ function exibirDadosFormularioAcao() {
         return;
     }
 
-    const valorNumero = Number.parseFloat(valorMetaRaw);
+    const valorNumero = valorMetaRaw === "" ? Number.NaN : Number(valorMetaRaw);
     const valorFormatado = Number.isFinite(valorNumero) && valorNumero > 0
         ? formatarMoedaBRL(valorNumero)
-        : valorMetaRaw || "Não informado";
+        : escaparHTML(valorMetaRaw) || "Não informado";
 
     container.innerHTML = `
-        <div class="item-dado"><span>Nome</span><strong>${nome || "Não informado"}</strong></div>
-        <div class="item-dado"><span>E-mail</span><strong>${email || "Não informado"}</strong></div>
-        <div class="item-dado"><span>Objetivo financeiro</span><strong>${objetivo || "Não informado"}</strong></div>
+        <div class="item-dado"><span>Nome</span><strong>${escaparHTML(nome) || "Não informado"}</strong></div>
+        <div class="item-dado"><span>E-mail</span><strong>${escaparHTML(email) || "Não informado"}</strong></div>
+        <div class="item-dado"><span>Objetivo financeiro</span><strong>${escaparHTML(objetivo) || "Não informado"}</strong></div>
         <div class="item-dado"><span>Valor estimado da meta</span><strong>${valorFormatado}</strong></div>
-        <div class="item-dado"><span>Observações</span><strong>${observacoes || "Nenhuma observação informada"}</strong></div>
+        <div class="item-dado"><span>Observações</span><strong>${escaparHTML(observacoes) || "Nenhuma observação informada"}</strong></div>
     `;
 }

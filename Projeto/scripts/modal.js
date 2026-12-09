@@ -28,6 +28,12 @@ export function criarControladorModal() {
         }
     });
 
+    dialogo.addEventListener("keydown", (evento) => {
+        if (evento.key === "Escape") {
+            fechar();
+        }
+    });
+
     function abrir(item, formatarMoeda) {
         tituloEl.textContent = item.nome;
         if (categoriaEl) categoriaEl.textContent = item.categoria;
