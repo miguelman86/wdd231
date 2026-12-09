@@ -50,8 +50,8 @@ main {
 /* Cabeçalho e navegação */
 header,
 footer {
-    background: var(--azul);
-    background-image: var(--azul);
+    background-color: var(--azul-escuro);
+    background-image: linear-gradient(135deg, var(--azul-escuro), var(--azul));
     color: var(--branco);
 }
 
@@ -131,6 +131,7 @@ nav ul {
 nav a {
     text-decoration: none;
     color: var(--branco);
+    background-color: transparent;
     font-family: "Poppins", Arial, sans-serif;
     font-size: 0.92rem;
     font-weight: 600;
@@ -250,7 +251,7 @@ main>section:last-of-type:not(.introducao-economia):not(.beneficios-consumo) h2,
 
 /* Início */
 .hero {
-    background: var(--fundo-suave);
+    background-color: var(--fundo-suave);
     color: var(--verde);
     text-align: center;
     padding: 44px 20px;
