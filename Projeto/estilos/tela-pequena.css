@@ -50,7 +50,8 @@ main {
 /* Cabeçalho e navegação */
 header,
 footer {
-    background: linear-gradient(135deg, var(--azul-escuro), var(--azul));
+    background: var(--azul);
+    background-image: var(--azul);
     color: var(--branco);
 }
 
@@ -81,6 +82,8 @@ header {
 }
 
 .cabecalho h1 {
+    color: var(--branco);
+    background-color: transparent;
     font-size: 1.2rem;
     flex: 1;
 }
