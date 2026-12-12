@@ -30,4 +30,4 @@ export function mapearResumoItens(itens) {
         ...item,
         tituloFormatado: `${item.nome} (${item.tipo})`
     }));
-}
+} 

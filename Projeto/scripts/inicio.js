@@ -104,3 +104,5 @@ async function configurarCatalogoDinamico() {
         container.innerHTML = `<p class="erro-catalogo">Não foi possível carregar os itens financeiros agora. Tente recarregar a página.</p>`;
     }
 }
+
+// 
